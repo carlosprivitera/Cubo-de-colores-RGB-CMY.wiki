@@ -16,3 +16,4 @@ Publicación sobre los modelos de colores RGB y MCY en monitores e impresoras:
 
 * https://carlosprivitera.blogspot.com.ar/2016/04/modelos-de-color-rgb-y-cmy.html
 
+![Cubo de colores RGB](https://3.bp.blogspot.com/-vVGwVNVkgQc/We-vAId9o9I/AAAAAAAABCQ/dCvBIFaBR4I4DVGLc1lQKWXjWNsYE0tkQCLcBGAs/s1600/Cubo%2Bde%2Bcolores%2BRGB%2BRojo%2BVerde%2BAzul.png)
