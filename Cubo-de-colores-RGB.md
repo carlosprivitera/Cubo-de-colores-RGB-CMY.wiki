@@ -2,6 +2,8 @@
 
 El siguiente video muestra 2^24 colores, 16.777.216 colores, en formato RGB
 
+[https://youtu.be/IMwWkO2lFAY](https://youtu.be/IMwWkO2lFAY)
+
 Para obtener el programa que explora el cubo de colores visitar el repositorio de GitHub:
 
 * https://github.com/carlosprivitera/Cubo-de-colores-RGB-CMY
